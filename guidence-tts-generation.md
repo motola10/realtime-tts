@@ -10,12 +10,11 @@ This document provides instructions on how to set up the environment and run the
 
 ## Environment Setup
 
-### 1. Identify/Create Virtual Environment
-It is highly recommended to use a virtual environment to avoid dependency conflicts.
+### 1. Create Virtual Environment
 
 ```bash
 # Navigate to the project root
-cd "/Users/ctoitommey/Documents/OneDrives_bak/Documents/comp/Orpin AI Speaker/dev/bmad-orpin-ai-speaker"
+cd realtime-tts
 
 # Create a virtual environment if it doesn't exist
 python3 -m venv .venv
@@ -25,7 +24,6 @@ source .venv/bin/activate
 ```
 
 ### 2. Install Dependencies
-Install the required Google Cloud libraries and `setuptools`.
 
 ```bash
 pip install google-cloud-texttospeech setuptools
@@ -37,14 +35,13 @@ pip install google-cloud-texttospeech setuptools
 Point the script to your service account key file.
 
 ```bash
-export GOOGLE_APPLICATION_CREDENTIALS="/Users/ctoitommey/Documents/OneDrives_bak/Documents/comp/Orpin AI Speaker/dev/bmad-orpin-ai-speaker/dev-Repositories/svc-orpin-tts/google-credentials.json"
+export GOOGLE_APPLICATION_CREDENTIALS=/path/to/google-credentials.json
 ```
 
 ### 2. Execute the Script
-Run the test script from the `svc-orpin-tts` directory.
+Run the test script from the `realtime-tts` directory.
 
 ```bash
-cd "/Users/ctoitommey/Documents/OneDrives_bak/Documents/comp/Orpin AI Speaker/dev/bmad-orpin-ai-speaker/dev-Repositories/svc-orpin-tts"
 python3 test_google_tts.py
 ```
 
